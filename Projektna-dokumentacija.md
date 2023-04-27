@@ -43,3 +43,4 @@ Na ukupnu cijenu projekta koja iznosi 4.736,00 € dodali smo iznose fiksnih i v
 
 ## **5. Ponuda**
 
+[Ponuda](https://github.com/foivz/pi23-psemiga-lspiranec-tsmetisko/blob/bdb266b2b96dce12db812f48797487582268a61d/Documentation/Ponuda.pdf)
