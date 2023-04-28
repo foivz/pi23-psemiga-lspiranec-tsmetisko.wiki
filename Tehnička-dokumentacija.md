@@ -179,3 +179,22 @@ Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje
 #### 2.5.4.1 Opis
 #### 2.5.4.2 Scenarij korištenja
 #### 2.5.4.3 Logika scenarija
+
+## 2.6 Detaljna specifikacija funkcionalnosti kreiranje i ažuriranje cjenika, stvaranje obrasca za prigovore/poboljšanja i evidencija termina korisnika (David Milanović)
+
+### 2.6.1 Slučaj korištenja kreiranje i ažuriranje cjenika
+#### 2.6.1.1 Opis
+#### 2.6.1.2 Scenarij korištenja
+#### 2.6.1.3 Logika scenarija
+
+### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
+
+#### 2.6.2.1 Opis 
+#### 2.6.2.2 Scenarij korištenja
+#### 2.6.2.3 Logika scenarija
+
+### 2.6.3 Slučaj korištenja evidencija termina korisnika
+
+#### 2.6.3.1 Opis 
+#### 2.6.3.2 Scenarij korištenja
+#### 2.6.3.3 Logika scenarija
