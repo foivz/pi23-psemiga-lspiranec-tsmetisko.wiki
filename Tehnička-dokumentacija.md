@@ -184,17 +184,20 @@ Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje
 
 ### 2.6.1 Slučaj korištenja kreiranje i ažuriranje cjenika
 #### 2.6.1.1 Opis
+Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postojećih, dok korisnik ima opciju samo pregledati cjenik.
 #### 2.6.1.2 Scenarij korištenja
 #### 2.6.1.3 Logika scenarija
 
 ### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
 
 #### 2.6.2.1 Opis 
+Korisnik ima mogućnost kreiranja obrasca za prigovore/poboljšanja. Zaposlenik prigovor/poboljšanje može prihvatiti ili odbiti uz obrazloženje u komentaru.
 #### 2.6.2.2 Scenarij korištenja
 #### 2.6.2.3 Logika scenarija
 
 ### 2.6.3 Slučaj korištenja evidencija termina korisnika
 
 #### 2.6.3.1 Opis 
+Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati rezultate odigranih susreta. Također aplikacija nudi mogućnost generiranja osoba u timove za sljedeći termin odigravanja susreta.
 #### 2.6.3.2 Scenarij korištenja
 #### 2.6.3.3 Logika scenarija
