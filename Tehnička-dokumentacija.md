@@ -56,7 +56,8 @@ Najam sportske opreme – dijagram aktivnosti
 ![najam opreme](https://user-images.githubusercontent.com/92980414/235068753-cf18eb7c-e665-44ec-bdae-eea49f473ba8.png)
 
 Najam sportske opreme – dijagram slijeda
- 
+![najam opreme2](https://user-images.githubusercontent.com/92980414/235068887-74ac8a36-c55e-4596-9de7-d0152f0fc4f2.png)
+
 
 ## 6.2. Najam privatnog trenera
 ### 6.2.1. Opis
@@ -68,9 +69,11 @@ Ova funkcionalnost dostupna je svim korisnicima prijavljenim u sustav. Svaki kor
 4. Odabir se sprema u bazu podataka
 6.2.3. Logika scenarija
 Najam privatnog trenera – dijagram aktivnosti
- 
+![najam trenera](https://user-images.githubusercontent.com/92980414/235068969-d2199335-5a3a-4a2a-aebe-1f83c32c693b.png)
+
 Najam privatnog trenera – dijagram slijeda
- 
+![najam trenera2](https://user-images.githubusercontent.com/92980414/235069049-52ea7d9a-42ce-48f0-b94a-5295a0bba614.png)
+
 
 ## 6.3. Plaćanje
 ### 6.3.1. Opis
@@ -84,6 +87,8 @@ Iznajmljeni prostor, opremu ili trenera korisnik može platiti karticom putem ap
 
 ### 6.3.3. Logika scenarija
 Plaćanje – dijagram aktivnosti
- 
+![placanje](https://user-images.githubusercontent.com/92980414/235069091-b74abc76-82b2-4aed-999e-a5b459bae614.png)
+
 Plaćanje – dijagram slijeda
- 
+![placanje2](https://user-images.githubusercontent.com/92980414/235069118-040f1c76-d11c-4536-b853-cc61326f60f5.png)
+
