@@ -53,7 +53,8 @@ Ova funkcionalnost dostupna je svim prijavljenim korisnicima. Korisnik, ukoliko 
 4. Odabir se pohranjuje u bazu podataka
 6.1.3. Logika scenarija
 Najam sportske opreme – dijagram aktivnosti
- 
+![najam opreme](https://user-images.githubusercontent.com/92980414/235068753-cf18eb7c-e665-44ec-bdae-eea49f473ba8.png)
+
 Najam sportske opreme – dijagram slijeda
  
 
