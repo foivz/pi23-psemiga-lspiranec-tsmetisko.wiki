@@ -105,11 +105,28 @@ Slučaj korištenja Registracija mogu aktivirati samo neregistrirani korisnici. 
 3. Sustav provjerava ispravnost unesenih podataka te dodaje korisnika u listu registriranih korisnika
 ![us_rega](https://user-images.githubusercontent.com/92997803/167312469-69c7659d-daca-49dd-8e3a-d0e6106e9bac.jpg)
 #### 2.5.1.3 Logika scenarija
+Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i dijagramom aktivnosti.
+**dijagram aktivnosti**
+![dijagram_aktivnosti_registracija vpd](https://user-images.githubusercontent.com/92997803/167312491-be8fc0f6-da21-480f-95b9-59391fdc2bc1.jpg)
+**dijagram klasa**
+![dk_registracija (1)](https://user-images.githubusercontent.com/92997803/167312508-25115e6b-0b18-4c8b-a30e-3ca00bb5b7ed.jpg)
 
 ## 2.5.2 Slučaj korištenja prijave zaposlenika i članova
 #### 2.5.2.1 Opis
+Slučaj korištenja Prijava mogu aktivirati samo registrirani korisnici. Popunjavanjem ove forme registrirani korisnici prijavljuju se u sustav te dobivaju sve mogućnosti koje pripadaju njegovoj ulozi te su opisane u dijagramima slučajeva korištenja.
+
 #### 2.5.2.2 Scenarij korištenja
+1. Korisnik ulazi u formu prijava
+2. Korisnik popunjava formu za unos podataka
+3. Sustav pokreće početnu formu i daje korisniku ovlasti ovisno o njegovoj ulozi
+Preko dijagrama slučaja korištenja prikazat ćemo kako registrirani korisnik dolazi u interakciju sa sustavom za prijavu. Na slici ispod prikazan je dijagram slučajeva korištenja Prijava.
+![rega](https://user-images.githubusercontent.com/92997803/167312638-db8a2fb8-87f1-4696-b4df-9354ed31b7a1.jpg)
 #### 2.5.2.3 Logika scenarija
+Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i dijagramom aktivnosti.
+**dijagram aktivnosti**
+![dijagram_aktivnosti_prijava](https://user-images.githubusercontent.com/92997803/167312695-db8727a4-a8cf-4c3c-a0aa-dfd8b4e63913.jpg)
+**dijagram slijeda**
+![dijagram_slijeda_prijava](https://user-images.githubusercontent.com/92997803/167312703-7193c5ae-e791-46a9-b49b-6a294df9ea69.jpg)
 
 ## 2.5.3 Slučaj korištenja prijave za izradu vlastitih trening programa
 #### 2.5.3.1 Opis
