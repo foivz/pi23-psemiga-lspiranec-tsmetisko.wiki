@@ -1,0 +1,88 @@
+## 2.1. Specifikacija korisničkih zahtjeva
+### 2.1.1. Svrha (namjena) dokumenta (Tomislav Smetiško)
+Ovaj dokument je namijenjen naručitelju aplikacije i svim članovima projektnog tima. Tehnička dokumentacija, korisnicima aplikacije, ali i njezinim kreatorima daje uvid u razvojnu okolinu te detaljnu specifikaciju dizajna proizvoda. Također daje uvid u funkcionalne i nefunkcionalne zahtjeve aplikacije kako bi kasnije bio koristan sustavnim analitičarima, programerima i ostalim stručnim radnicima na ovom projektu.
+
+### 2.1.2. Opseg (Tomislav Smetiško)
+Svrha ovog projekta i ove aplikacije je razviti novi sustav za sportske centre. Taj sustav bi služio za olakšano upravljanje sportskim centrom, odnosno olakšao bi i ubrzao najam terena, trenera, priključivanje sportskim aktivnostima te izradu vlastitih. Korisnicima bi omogućio provjeru dostupnosti tih trenera i terena te bi ih korisnici mogli ocijeniti, odnosno ostaviti neku povratnu informaciju koja bi centru poslužila za unaprjeđenje svojih usluga.
+
+### 2.1.3. Definicije, akronimi, skraćenice (Tomislav Smetiško)
+U dokumentaciji nismo koristili nikakve posebne pojmove, akronime ili skraćenice.
+
+### 2.1.4. Reference (Tomislav Smetiško)
+
+### 2.1.5. Struktura dokumenta (Tomislav Smetiško)
+U dokumentu se nalazi detaljan opis proizvoda, tj. definira se njegova perspektiva. Dalje se definira ciljana grupa korisnika, navode se i opisuju glavne funkcionalnosti koje rješenje treba implementirati. Također se definiraju i ograničenja koja utječu na razvoj programskog rješenja te se navode funkcionalni i nefunkcionalni zahtjevi za programska rješenja koja programerima i dizajnerima moraju pružiti sve potrebne informacije kako bi izradili, odnosno implementirali rješenje.
+
+### 2.1.6. Općeniti opis (Tomislav Smetiško)
+
+### 2.1.6.1. Perspektiva proizvoda
+Rent-A-Field zamišljen je kao potpuno samostalna i neovisna aplikacija. Aplikacija se izvodi na računalu moderatora i korisnika. Baza podataka bila bi centralizirana pošto se podaci moraju dijeliti među zaposlenicima i korisnicima. Rent-A-Field nije predviđen za interakciju s nekim drugim vanjskim sustavima te nema potrebu izravno koristiti komunikacijske tehnologije i hardver. 
+
+### 2.1.6.2. Funkcije proizvoda
+Glavne funkcije koje softversko rješenje Rent-A-Field sadržava:
+•	Najam i rezervacija sportskih terena
+•	Najam opreme
+•	Najam privatnog trenera
+•	Plaćanje
+•	Evidencija sportskih terena
+•	Izrada samostalne sportske aktivnosti
+•	Priključivanje sportskim aktivnostima
+•	Izvješće o korištenosti pojedinih trenera i terena
+
+### 2.1.6.3. Karakteristike korisnika
+Aplikaciju Rent-A-Field moći će koristiti zaposlenici sportskog centra te sve osobe koje se žele baviti sportom i biti fizički aktivni, a da su pritom stariji od 13 godina. Korisnike možemo podijeliti u dvije korisniče uloge po načinu korištenja aplikacije te različitim pravima koje imaju. Prva korisnička uloga je zaposlenik. Od njega se traži prijava u aplikaciju sa svojim posebnim podacima. Njegova uloga u aplikaciji zahtjeva evidenciju sportskih terena i korisnika te mora imati mogućnost i on sam napraviti rezervaciju za korisnika. Druga korisnička uloga je običan korisnik. Od njih će se također tražiti prijava i registracija u aplikaciju sa svojim korisničkim podacima. Oni će imati mogućnost rezervacije i najma terena, trenera, opreme i slično te će imati i mogućnost plaćana karticom preko same aplikacije. Ni za zaposlenike ni za korisnike nije potrebna prevelika razina računalne i tehničke pismenosti no poželjno je da ona bude što veća.
+
+### 2.1.6.4. Ograničenja
+Kako bi uopće bilo moguće koristiti aplikaciju, korisnik mora izraditi korisnički račun sa osobnim podacima. Iz tog razloga potrebno je biti u skladu s Zakonom o zaštiti osobnih podataka. 
+Aplikacija podržava kartično plaćanje te je iz tog razloga potrebno biti i u skladu s Zakonom o fiskalizaciji u prometu gotovinom.
+
+### 2.1.6.5. Pretpostavke i ovisnosti
+Što se tiče vremenskog razdoblja izrade softverskog rješenja, ne očekuju se posebne izmjene u odabranoj tehnologiji koje bi mogle izazvati promjene softverskih zahtjeva.
+
+### 2.1.6.6. Ostalo
+Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg softverskog rješenja.
+ 
+# 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
+## 6.1. Slučaj korištenja najma sportske opreme
+### 6.1.1. Opis
+Ova funkcionalnost dostupna je svim prijavljenim korisnicima. Korisnik, ukoliko to želi ili mu je potrebno za trening, može iznajmiti dodatnu sportsku opremu.
+### 6.1.2. Scenarij korištenja
+1. Korisnik pristupa formi za najam sportske opreme
+2. Otvara se forma gdje postoji prikaz dostupne sportske opreme
+3. Korisnik odabire željenu opremu
+4. Odabir se pohranjuje u bazu podataka
+6.1.3. Logika scenarija
+Najam sportske opreme – dijagram aktivnosti
+ 
+Najam sportske opreme – dijagram slijeda
+ 
+
+## 6.2. Najam privatnog trenera
+### 6.2.1. Opis
+Ova funkcionalnost dostupna je svim korisnicima prijavljenim u sustav. Svaki korisnik, ukoliko to želi, može unajmiti privatnog trenera koji će mu pomoći u treningu.
+### 6.2.2. Scenarij korištenja
+1. Korisnik pristupa formi za odabir privatnog trenera
+2. Otvara se forma gdje je moguće vidjeti te odabrati privatnog trenera
+3. Korisnik odabire trenera
+4. Odabir se sprema u bazu podataka
+6.2.3. Logika scenarija
+Najam privatnog trenera – dijagram aktivnosti
+ 
+Najam privatnog trenera – dijagram slijeda
+ 
+
+## 6.3. Plaćanje
+### 6.3.1. Opis
+Iznajmljeni prostor, opremu ili trenera korisnik može platiti karticom putem aplikacije.
+### 6.3.2. Scenarij korištenja
+1. Korisnik pristupa formi za plaćanje
+2. Otvara se forma s prikazom rezervacije
+3. Korisnik odabire rezervaciju koju želi platiti
+4. Otvara se forma za plaćanje
+5. Korisnik plaća rezervaciju
+
+### 6.3.3. Logika scenarija
+Plaćanje – dijagram aktivnosti
+ 
+Plaćanje – dijagram slijeda
+ 
