@@ -42,7 +42,7 @@ Aplikacija podržava kartično plaćanje te je iz tog razloga potrebno biti i u 
 ### 2.1.6.6. Ostalo
 Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg softverskog rješenja.
  
-# 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
+## 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
 ## 6.1. Slučaj korištenja najma sportske opreme
 ### 6.1.1. Opis
 Ova funkcionalnost dostupna je svim prijavljenim korisnicima. Korisnik, ukoliko to želi ili mu je potrebno za trening, može iznajmiti dodatnu sportsku opremu.
