@@ -130,8 +130,16 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i di
 
 ## 2.5.3 Slučaj korištenja prijave za izradu vlastitih trening programa
 #### 2.5.3.1 Opis
+Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje se kasnije mogu priključivati i ostali korisnici aplikacije.
 #### 2.5.3.2 Scenarij korištenja
+1. Korisnik pristupa formi za prijavu za izradu vlastitih trening programa
+2. Otvara se forma sa obrascem za izradu programa
+3. Korisnik ispunjava obrazac
+4. Sustav dodaje program na popis vlastitih trening programa
 #### 2.5.3.3 Logika scenarija
+![Dijagram aktivnosti - Prijava za izradu vlastitih trening programa](https://user-images.githubusercontent.com/92980414/167313832-9822fe87-6f1f-49c0-a560-7d54eb2c04bb.jpg)
+
+![Dijagram slijeda - Prijava za izradu vlastitih trening programa](https://user-images.githubusercontent.com/92980414/167313840-1812f11a-6205-4d69-9cd9-8885d9f0b482.jpg)
 
 ## 2.5.4 Slučaj korištenja izbora i pregleda terena
 #### 2.5.4.1 Opis
