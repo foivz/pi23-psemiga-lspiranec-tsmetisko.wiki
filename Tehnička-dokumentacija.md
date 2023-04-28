@@ -197,6 +197,11 @@ Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postoje
 #### 2.6.2.1 Opis 
 Korisnik ima mogućnost kreiranja obrasca za prigovore/poboljšanja. Zaposlenik prigovor/poboljšanje može prihvatiti ili odbiti uz obrazloženje u komentaru.
 #### 2.6.2.2 Scenarij korištenja
+1. Korisnik otvara formu za kreiranje obrasca za prigovore/poboljšanja
+2. Kreira novi obrazac 
+3. Označava na koji dio se odnosi prigovor/poboljšanje (Usluga, Oprema, Prostor...)
+4. Dodavanje komentara
+5. Nakon kreiranja, sustav pohranjuje podatke te korisnik čeka odgovor administratora.
 #### 2.6.2.3 Logika scenarija
 
 ### 2.6.3 Slučaj korištenja evidencija termina korisnika
@@ -204,4 +209,9 @@ Korisnik ima mogućnost kreiranja obrasca za prigovore/poboljšanja. Zaposlenik 
 #### 2.6.3.1 Opis 
 Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati rezultate odigranih susreta. Također aplikacija nudi mogućnost generiranja osoba u timove za sljedeći termin odigravanja susreta.
 #### 2.6.3.2 Scenarij korištenja
+1. Korisnik otvara formu za evidenciju termina
+2. Korisnik odabire željeni odrađeni termin te unosi podatke o rezultatu
+3. Sustav pohranjuje podatke.
+4. Korisnik odabire željeni sport te unosi imena u polja predviđena za to (broj polja je u ovisnosti od odabranog sporta)
+5. Sustav generira unesena imena u različite timove po principu randomizacije
 #### 2.6.3.3 Logika scenarija
