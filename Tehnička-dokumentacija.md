@@ -41,7 +41,14 @@ Aplikacija podržava kartično plaćanje te je iz tog razloga potrebno biti i u 
 
 ### 2.1.6.6. Ostalo
 Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg softverskog rješenja.
- 
+
+## 2.1.7 Funkcionalni Zahtjevi (Leon Špiranec)
+| zahtjev | obrazloženje | način prikaza | prioritet [1-5] | izvor |
+|  :---:  |  :---:  | :---:  |  :---:  |  :---:  |
+|FZ-1|Sustav će omogućiti registraciju svim korisnicima te prijavu samo registriranim korisnicima i zaposlenicima |FitZona mora dozvoliti registraciju za bilo kojeg novog korisnika kako bi mogao izradit korisnički račun te koristitii aplikaciju te omogučiti prijavu na samo one korisnike koji su prvotno izradili korisnički račun, tj. registrirali se te zaposlenike koji već unaprijed imaju zadane podatke za prijavu. | Upisom novih vlastitih podataka treba rezultirati izradom novog računa te omogučiti daljni rad u sustavu. Upis ispravnih korisničkih podataka rezultira uspješnom prijavom i omogućava korisniki daljnji rad u sustavu. Unosom neispravnih korisničkih podataka, nije moguća u prijava u sustav te daljnji rad.|1|Naziv dokumenta kojim je zahtjev propisan ili dionika koji je podnio zahtjev.|
+
+## 2.1.8 Nefunkcionalni zahtjevi (Leon Špiranec)
+
 ## 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
 ## 6.1. Slučaj korištenja najma sportske opreme
 ### 6.1.1. Opis
