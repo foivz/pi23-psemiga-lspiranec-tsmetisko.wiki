@@ -59,7 +59,23 @@ Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg so
 |FZ-12|-|-|-|-|
 
 ## 2.1.8 Nefunkcionalni zahtjevi (Leon Špiranec)
-
+#### 2.1.8.1 Izgled sofwera 
+Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
+	Svi elementi u sustavu moraju biti jasno vidljivi te jasno prikazivati svoje funkcionalnosti.
+	Sustav će pratiti pratiti formalan/korporativni stil grafičkog sučelja.
+	Aplikacija podržava pomoć korisnicima u bilo kojem trenutku.
+#### 2.1.8.2 Upotrebljivost softwera
+Aplikacija treba znati raditi s pogreškama koje se eventualno mogu dogoditi u svakodnevnom korištenju aplikacije. 
+	Sustav bi trebao biti u mogućnosti moći nadograditi eventualnim dodatnim funkcionalostima, te bi također trebao imati mehanizam za održavanje i nadogradnju.
+#### 2.1.8.3 Perfomanse softwera
+Svaka funkcionalnost aplikacije treba biti dostupna u bilo kojem trenutku
+	Sustav će biti dostupan 24 sata na dan 365 dana u godini
+Podaci se moraju procesuirati, pohranjivati i izmjenjivati dovoljno velikom brzinom za nesmetan rad.
+Aplikacija je nužna obraditi određene podatke u što kraćem vremenskom intervalu.
+#### 2.1.8.4 Izvođenje softwera i okruženje
+Sustav treba raditi na računalima sa Windows 10 operacijskim sustavom ili niže.
+#### 2.1.8.5 Sigurnost i privatnos 
+Potrebno je dobro osigurati i zaštititi osjetljive podatke od trećih, zlonamjernih strana. U aplikaciji stoga postoji prijava u sustav za koju je potrebno unijeti ispravnu kombinaciju korisničkog imena i lozinke.
 ## 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
 ## 6.1. Slučaj korištenja najma sportske opreme
 ### 6.1.1. Opis
