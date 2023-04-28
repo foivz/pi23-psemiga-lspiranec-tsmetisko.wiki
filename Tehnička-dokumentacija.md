@@ -49,11 +49,11 @@ Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg so
 |FZ-2|Sustav će nam omogućiti izradu vlastitih trening programa|Ukoliko korisnik ima želje i ambicije za dijeljenjem i pokazivanjem svog znanja na ostale, moguće je izraditi vlastiti program u koji će se moći priključivati ostali korisnici|Na popisu željeni sportski prostor mora biti u određeno vrijeme dostupan kako bi se rezervirao i izradio vlastiti trening program. Ukoliko je željeni prostor već rezerviran, nije moguće izraditi vlastiti trening program.|5|
 |FZ-3|Sustav će nam omogućiti uvid u raspoloživost i popis svih terena|Kako bi korisnici imali uvid u raspoloživost te popis svih prostora, bitno je pravovremeno voditi evidenciju svih dostupnih prostora.|U sustavu je moguće vidjeti dostupnost nekog prostora te shodno tome, korisnik može odabrati neki teren|3|
 |FZ-4|-|-|-|-|
-|FZ-5|-|-|-|-|
+|FZ-5|Sustav će zaposlenicima omogućiti evidenciju prostora|Zaposlenici svaki dan moraju voditi plan o terminima sportskih terena, odnosno zaposlenik mora bit u mogućnosti promijeniti dostupnost nekog sportskog terena.|U sustavu je moguće vidjeti popis svih dostupnih sportskih terena, i taj popis mora biti dnevno ažuriran i vidljiv|-|
 |FZ-6|-|-|-|-|
-|FZ-7|-|-|-|-|
-|FZ-8|-|-|-|-|
-|FZ-9|-|-|-|-|
+|FZ-7|Sustav će korisnicima omogućiti najam dodatne sportske opreme|Po odabiru određenog sportskog terena, korisniku se mora dati na mogućnost dodatna oprema koja je dopuštena za korištenje u prethodno odabranom sportskom prostoru|Odabirom ili rezervacijom pojedinog sportskog prostora, sustav nam prikazuje dodatnu sportsku opremu koja je dostupna za određeni prostor|-|
+|FZ-8|Sustav će nam omogučiti najam privatnog trenera|Ukoliko neki korisnik ima želju priključiti se određenim aktivnostima, no nije upoznat ili spreman sa aktivnostima, sustav nam daje mogućnost uzimanja privatnog trenera koji će korisnika upoznati sa načinom rada i upoznati sa svim aktivnostima|U sustavu na popisu moraju biti prikazani svi dostupni treneri koji se mogu angažirati.|-|
+|FZ-9|Sustav će omogućiti online plaćanje rezervacije prostora|Korisnik može platiti rezervaciju prostora online putem kreditne kartice koji omogućava provedbu pojedine transakcije.|Nakon plaćanja odabrane rezervacije, sustav ažurira status plaćene rezervacije u „Plaćena“|-|
 |FZ-10|-|-|-|-|
 |FZ-11|-|-|-|-|
 |FZ-12|-|-|-|-|
