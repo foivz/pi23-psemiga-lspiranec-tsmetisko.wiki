@@ -92,3 +92,25 @@ Plaćanje – dijagram aktivnosti
 Plaćanje – dijagram slijeda
 ![placanje2](https://user-images.githubusercontent.com/92980414/235069118-040f1c76-d11c-4536-b853-cc61326f60f5.png)
 
+
+## 2.5 Detaljna specifikacija funkcionalnosti registracije i prijave, prijave za izradu vlastitih trening programa te izbora i pregleda terena (Leon Špiranec)
+
+### 2.5.1 Slučaj korištenja registracije zaposlenika i članova
+#### 2.5.1.1 Opis
+#### 2.5.1.2 Scenarij korištenja
+#### 2.5.1.3 Logika scenarija
+
+## 2.5.2 Slučaj korištenja prijave zaposlenika i članova
+#### 2.5.2.1 Opis
+#### 2.5.2.2 Scenarij korištenja
+#### 2.5.2.3 Logika scenarija
+
+## 2.5.3 Slučaj korištenja prijave za izradu vlastitih trening programa
+#### 2.5.3.1 Opis
+#### 2.5.3.2 Scenarij korištenja
+#### 2.5.3.3 Logika scenarija
+
+## 2.5.4 Slučaj korištenja izbora i pregleda terena
+#### 2.5.4.1 Opis
+#### 2.5.4.2 Scenarij korištenja
+#### 2.5.4.3 Logika scenarija
