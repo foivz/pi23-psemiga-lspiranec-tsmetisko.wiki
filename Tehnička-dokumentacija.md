@@ -97,7 +97,13 @@ Plaćanje – dijagram slijeda
 
 ### 2.5.1 Slučaj korištenja registracije zaposlenika i članova
 #### 2.5.1.1 Opis
+Slučaj korištenja Registracija mogu aktivirati samo neregistrirani korisnici. Popunjavanjem ove forme neregistrirani korisnici registriraju se u sustav te dobivaju sve mogućnosti registriranog korisnika koje su opisane u dijagramima slučajeva korištenja.
+
 #### 2.5.1.2 Scenarij korištenja
+1. Korisnik ulazi u formu registracija
+2. Korisnik popunjava formu za unos podataka
+3. Sustav provjerava ispravnost unesenih podataka te dodaje korisnika u listu registriranih korisnika
+![us_rega](https://user-images.githubusercontent.com/92997803/167312469-69c7659d-daca-49dd-8e3a-d0e6106e9bac.jpg)
 #### 2.5.1.3 Logika scenarija
 
 ## 2.5.2 Slučaj korištenja prijave zaposlenika i članova
