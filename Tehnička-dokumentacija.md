@@ -186,6 +186,10 @@ Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje
 #### 2.6.1.1 Opis
 Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postojećih, dok korisnik ima opciju samo pregledati cjenik.
 #### 2.6.1.2 Scenarij korištenja
+1. Zaposlenik otvara formu s cjenikom
+2. Odabire mogućnost dodavanja nove stavke u cjenik
+3. Popunjava sva polja koja su obavezna
+4. Nakon popunjavanja, sustav pohranjuje promjene
 #### 2.6.1.3 Logika scenarija
 
 ### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
