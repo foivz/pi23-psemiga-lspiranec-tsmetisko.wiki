@@ -47,6 +47,16 @@ Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg so
 |  :---:  |  :---:  | :---:  |  :---:  |  :---:  |
 |FZ-1|Sustav će omogućiti registraciju svim korisnicima te prijavu samo registriranim korisnicima i zaposlenicima |Rent-A-Field mora dozvoliti registraciju za bilo kojeg novog korisnika kako bi mogao izraditi korisnički račun i koristiti aplikaciju te omogučiti prijavu na samo one korisnike koji su prvotno izradili korisnički račun, tj. registrirali se. Zaposlenici već unaprijed imaju zadane podatke za prijavu. | Upisom novih vlastitih podataka treba rezultirati izradom novog računa te omogučiti daljni rad u sustavu. Upis ispravnih korisničkih podataka rezultira uspješnom prijavom i omogućava korisniki daljnji rad u sustavu. Unosom neispravnih korisničkih podataka, nije moguća u prijava u sustav te daljnji rad.|1|Naziv dokumenta kojim je zahtjev propisan ili dionika koji je podnio zahtjev.|
 |FZ-2|-|-|-|-|
+|FZ-3|-|-|-|-|
+|FZ-4|-|-|-|-|
+|FZ-5|-|-|-|-|
+|FZ-6|-|-|-|-|
+|FZ-7|-|-|-|-|
+|FZ-8|-|-|-|-|
+|FZ-9|-|-|-|-|
+|FZ-10|-|-|-|-|
+|FZ-11|-|-|-|-|
+|FZ-12|-|-|-|-|
 
 ## 2.1.8 Nefunkcionalni zahtjevi (Leon Špiranec)
 
