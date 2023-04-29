@@ -88,23 +88,38 @@ Namjena dokumenta je detaljnija razrada ranije navedenih funkcionalnosti koje mo
 Opseg ovog projekta opisuje rezervaciju i najam sportskih terena te priključivanje nekom od već rezerviranih prostora. Cilj projekta je izrada aplikacija koja će svojom jednostavnošću i dizajnom očarati korisnike i probiti se na tržištu. Baza podataka koja će biti korištena se nalazi na udaljenom serveru.
 ### 2.2.4 Pohrana podataka
 Ovdje će biti navedene tablice podataka u koje će se spremati različiti podaci:
+
 •Korisnici – svaki korisnik koji će se koristiti aplikacijom će biti registriran i pohranjen u bazu podataka. Korisnik će biti identificiran imenom, prezimenom, email adresom i brojem mobitela
+
 •Zaposlenici – kao i korisnik, zaposlenik će biti registriran u aplikaciji i uz sve atribute koje sadržava korisnik dodatno će imati mjesto gdje je zaposlen, radno vrijeme i ulogu.
+
 •Sportski prostor – Svaki od sportskih prostora sadržava ime, adresu, sliku, datum i vrijeme u kojima je moguć najam i rezervacija prostora.
+
 •Rezervacija – Svaka rezervacija napravljena kroz aplikaciju bit će spremljena u bazu podataka, a sastojat će se identifikacijskog broja, datuma i duljine (u satima) rezervacije i korisnika koji je rezervirao.
 
 ## 2.3 Dizajn softverskog sustava (Petar Šemiga)
 •Slučaj korištenja „Registracija i prijava“ (Leon Špiranec)
+
 •Slučaj korištenja „Prijava za izradu vlastitih trening programa“ (Leon Špiranec)
+
 •Slučaj korištenja „Izbor i pregled terena“ (Leon Špiranec)
+
 •Slučaj korištenja „Kreiranje događaja“ (Petar Šemiga)
+
 •Slučaj korištenja „Evidencija termina“ (Petar Šemiga)
+
 •Slučaj korištenja „Stvaranje i brisanje terena“ (Petar Šemiga)
+
 •Slučaj korištenja „Najam sportske opreme“ (Tomislav Smetiško)
+
 •Slučaj korištenja „Najam privatnog trenera“ (Tomislav Smetiško)
+
 •Slučaj korištenja „Plaćanje“ (Tomislav Smetiško)
+
 •Slučaj korištenja „Kreiranje i ažuriranje cjenika“ (David Milanović)
+
 •Slučaj korištenja „Stvaranje obrazca za prigovore/poboljšanja“ (David Milanović)
+
 •Slučaj korištenja „Evidencija termina korisnika“ (David Milanović)
 
 ## 2.4 Arhitektura sustava (Petar Šemiga)
