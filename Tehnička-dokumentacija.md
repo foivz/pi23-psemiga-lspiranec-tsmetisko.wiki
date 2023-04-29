@@ -299,6 +299,8 @@ Ova funkcionalnost omogućava kreiranje događaja kojem se pridodaje slobodan te
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
 
 **dijagram aktivnosti**
+
+
 **dijagram slijeda**
 
 
