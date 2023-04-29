@@ -327,13 +327,13 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i
 ![dijagramaktivnosti2 2](https://user-images.githubusercontent.com/92997956/235319699-8ed98282-dd01-402a-ac0c-70185d67e880.jpg)
 
 **dijagram slijeda ažuriranja termina**
-![dijagramslijeda2 2](https://user-images.githubusercontent.com/92997956/235321847-1c30ac36-be86-479b-adc1-bfb1938e487a.JPG)
+![dijagramslijeda2 2](https://user-images.githubusercontent.com/92997956/235322388-96ddaeb1-4ce4-408f-8c45-2c7ef7604c98.JPG)
 
 **dijagram aktivnosti brisanja termina**
 ![dijagramaktivnosti2 3](https://user-images.githubusercontent.com/92997956/235319736-a4fde6f8-2153-41ed-ae9f-9aee112c7fa7.JPG)
 
 **dijagram slijeda brisanja termina**
-![diajgramslijeda2 3](https://user-images.githubusercontent.com/92997956/235321856-943df890-9f59-4d40-b846-4808aa6234d6.JPG)
+![dijagramslijeda2 3](https://user-images.githubusercontent.com/92997956/235322391-b6ba6e8f-a349-41dc-b533-dd4769edfff4.JPG)
 
 ### 2.8.3 Slučaj korištenja stvaranje i brisanje terena
 #### 2.8.3.1 Opis
