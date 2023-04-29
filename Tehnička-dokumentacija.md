@@ -195,6 +195,8 @@ Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postoje
 #### 2.6.1.3 Logika scenarija
 Dijagram slijeda
 ![Sequence Diagram1](https://user-images.githubusercontent.com/100964230/235296647-4409929e-9e06-43fe-94b3-08151c7b38f8.jpg)
+Dijagram klasa
+![Class Diagram1](https://user-images.githubusercontent.com/100964230/235297463-698a6eab-ee6b-4c97-ab14-2f79fd255401.jpg)
 
 
 ### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
