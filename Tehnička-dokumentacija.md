@@ -205,6 +205,7 @@ Korisnik ima mogućnost kreiranja obrasca za prigovore/poboljšanja. Zaposlenik 
 3. Označava na koji dio se odnosi prigovor/poboljšanje (Usluga, Oprema, Prostor...)
 4. Dodavanje komentara
 5. Nakon kreiranja, sustav pohranjuje podatke te korisnik čeka odgovor administratora.
+![Use Case Diagram2](https://user-images.githubusercontent.com/100964230/235294719-b8c7e2b6-cea1-4b37-a6c0-73c9b1a12d7b.jpg)
 #### 2.6.2.3 Logika scenarija
 
 ### 2.6.3 Slučaj korištenja evidencija termina korisnika
