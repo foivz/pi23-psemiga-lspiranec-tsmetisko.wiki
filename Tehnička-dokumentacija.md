@@ -73,7 +73,7 @@ Svaka funkcionalnost aplikacije treba biti dostupna u bilo kojem trenutku
 Podaci se moraju procesuirati, pohranjivati i izmjenjivati dovoljno velikom brzinom za nesmetan rad.
 Aplikacija je nužna obraditi određene podatke u što kraćem vremenskom intervalu.
 #### 2.1.8.4 Izvođenje softwera i okruženje
-Sustav treba raditi na računalima sa Windows 10 operacijskim sustavom ili niže.
+Sustav treba raditi na računalima sa Windows 11 operacijskim sustavom ili niže.
 #### 2.1.8.5 Sigurnost i privatnos 
 Potrebno je dobro osigurati i zaštititi osjetljive podatke od trećih, zlonamjernih strana. U aplikaciji stoga postoji prijava u sustav za koju je potrebno unijeti ispravnu kombinaciju korisničkog imena i lozinke.
 ## 6. Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
