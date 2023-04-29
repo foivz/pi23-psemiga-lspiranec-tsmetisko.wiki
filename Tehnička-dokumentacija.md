@@ -222,3 +222,5 @@ Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati
 #### 2.6.3.3 Logika scenarija
 Dijagram aktivnosti
 ![Activity Diagram3](https://user-images.githubusercontent.com/100964230/235295643-2a026994-7bf9-4277-81aa-fa71f6f86367.jpg)
+Dijagram slijeda
+![Sequence Diagram3](https://user-images.githubusercontent.com/100964230/235296258-bc00793b-26dc-4260-a07b-8156c00ffeae.jpg)
