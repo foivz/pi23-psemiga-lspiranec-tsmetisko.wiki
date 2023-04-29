@@ -137,7 +137,13 @@ Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje
 
 ## 2.5.4 Slučaj korištenja izbora i pregleda terena
 #### 2.5.4.1 Opis
+Korisnik dobiva uvid u raspoloživost i popis svih terena
 #### 2.5.4.2 Scenarij korištenja
+1. Korisnik pristupa formi za popis terena 
+2. Korisnik bira datum i vrijeme željenog termina
+3. Aplikacija prikazuje raspoložive terene u odabrano vrijeme.
+4. Korisnik odabire željeni teren
+5. Aplikacija otvara novu formu odabranog terena
 #### 2.5.4.3 Logika scenarija
 
 ## 2.6 Detaljna specifikacija funkcionalnosti kreiranje i ažuriranje cjenika, stvaranje obrasca za prigovore/poboljšanja i evidencija termina korisnika (David Milanović)
