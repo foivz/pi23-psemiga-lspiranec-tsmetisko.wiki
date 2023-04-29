@@ -182,15 +182,15 @@ Dijagram slijeda
 ![Sequence Diagram3](https://user-images.githubusercontent.com/100964230/235296258-bc00793b-26dc-4260-a07b-8156c00ffeae.jpg)
 
 ## 2.7 Detaljna specifikacija funkcionalnosti najma sportske opreme, najma privatnog trenera i plaćanja usluga (Tomislav Smetiško)
-## 2.7.1 Slučaj korištenja najma sportske opreme
-### 2.7.1.1 Opis
+### 2.7.1 Slučaj korištenja najma sportske opreme
+#### 2.7.1.1 Opis
 Ova funkcionalnost dostupna je svim prijavljenim korisnicima. Korisnik, ukoliko to želi ili mu je potrebno za trening, može iznajmiti dodatnu sportsku opremu.
-### 2.7.1.2 Scenarij korištenja
+#### 2.7.1.2 Scenarij korištenja
 1. Korisnik pristupa formi za najam sportske opreme
 2. Otvara se forma gdje postoji prikaz dostupne sportske opreme
 3. Korisnik odabire željenu opremu
 4. Odabir se pohranjuje u bazu podataka
-### 2.7.1.3 Logika scenarija
+#### 2.7.1.3 Logika scenarija
 Najam sportske opreme – dijagram aktivnosti
 ![najam opreme](https://user-images.githubusercontent.com/92980414/235068753-cf18eb7c-e665-44ec-bdae-eea49f473ba8.png)
 
@@ -198,15 +198,15 @@ Najam sportske opreme – dijagram slijeda
 ![najam opreme2](https://user-images.githubusercontent.com/92980414/235068887-74ac8a36-c55e-4596-9de7-d0152f0fc4f2.png)
 
 
-## 2.7.2 Najam privatnog trenera
-### 2.7.2.1 Opis
+### 2.7.2 Najam privatnog trenera
+#### 2.7.2.1 Opis
 Ova funkcionalnost dostupna je svim korisnicima prijavljenim u sustav. Svaki korisnik, ukoliko to želi, može unajmiti privatnog trenera koji će mu pomoći u treningu.
-### 2.7.2.2 Scenarij korištenja
+#### 2.7.2.2 Scenarij korištenja
 1. Korisnik pristupa formi za odabir privatnog trenera
 2. Otvara se forma gdje je moguće vidjeti te odabrati privatnog trenera
 3. Korisnik odabire trenera
 4. Odabir se sprema u bazu podataka
-### 2.7.2.3 Logika scenarija
+#### 2.7.2.3 Logika scenarija
 Najam privatnog trenera – dijagram aktivnosti
 ![najam trenera](https://user-images.githubusercontent.com/92980414/235068969-d2199335-5a3a-4a2a-aebe-1f83c32c693b.png)
 
@@ -215,17 +215,17 @@ Najam privatnog trenera – dijagram slijeda
 
 
 
-## 2.7.3. Slučaj korištenja najma sportske opreme
-### 2.7.3.1 Opis
+###2.7.3. Slučaj korištenja najma sportske opreme
+####2.7.3.1 Opis
 Iznajmljeni prostor, opremu ili trenera korisnik može platiti karticom putem aplikacije.
-### 2.7.3.2 Scenarij korištenja
+#### 2.7.3.2 Scenarij korištenja
 1. Korisnik pristupa formi za plaćanje
 2. Otvara se forma s prikazom rezervacije
 3. Korisnik odabire rezervaciju koju želi platiti
 4. Otvara se forma za plaćanje
 5. Korisnik plaća rezervaciju
 
-### 2.7.3.3 Logika scenarija
+#### 2.7.3.3 Logika scenarija
 Plaćanje – dijagram aktivnosti
 ![placanje](https://user-images.githubusercontent.com/92980414/235069091-b74abc76-82b2-4aed-999e-a5b459bae614.png)
 
