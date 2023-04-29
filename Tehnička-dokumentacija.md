@@ -190,6 +190,9 @@ Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postoje
 2. Odabire mogućnost dodavanja nove stavke u cjenik
 3. Popunjava sva polja koja su obavezna
 4. Nakon popunjavanja, sustav pohranjuje promjene
+5. Korisnik ima mogućnost pregleda cjenika
+![Use Case Diagram1](https://user-images.githubusercontent.com/100964230/235294649-f1c265f5-6902-4bcc-afe3-f9b13a272c64.jpg)
+#### 2.5.2.3 Logika scenarija
 #### 2.6.1.3 Logika scenarija
 
 ### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
