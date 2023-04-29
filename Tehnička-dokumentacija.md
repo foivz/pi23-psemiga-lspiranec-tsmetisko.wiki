@@ -269,3 +269,17 @@ Plaćanje – dijagram slijeda
 ![placanje2](https://user-images.githubusercontent.com/92980414/235069118-040f1c76-d11c-4536-b853-cc61326f60f5.png)
 
 ## 2.8 Detaljna specifikacija funkcionalnosti kreiranja događaja, evidencije termina i stvaranje i brisanje terena(Petar Šemiga)
+### 2.8.1 Slučaj korištenja kreiranje i ažuriranje cjenika
+#### 2.8.1.1 Opis
+#### 2.8.1.2 Scenarij korištenja
+#### 2.8.1.3 Logika scenarija
+
+### 2.8.2 Slučaj korištenja kreiranje i ažuriranje cjenika
+#### 2.8.2.1 Opis
+#### 2.8.2.2 Scenarij korištenja
+#### 2.8.2.3 Logika scenarija
+
+### 2.8.3 Slučaj korištenja kreiranje i ažuriranje cjenika
+#### 2.8.3.1 Opis
+#### 2.8.3.2 Scenarij korištenja
+#### 2.8.3.3 Logika scenarija
