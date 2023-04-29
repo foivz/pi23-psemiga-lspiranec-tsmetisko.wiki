@@ -54,9 +54,9 @@ Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg so
 |FZ-7|Sustav će korisnicima omogućiti najam dodatne sportske opreme|Po odabiru određenog sportskog terena, korisniku se mora dati na mogućnost dodatna oprema koja je dopuštena za korištenje u prethodno odabranom sportskom prostoru|Odabirom ili rezervacijom pojedinog sportskog prostora, sustav nam prikazuje dodatnu sportsku opremu koja je dostupna za određeni prostor|-|
 |FZ-8|Sustav će nam omogučiti najam privatnog trenera|Ukoliko neki korisnik ima želju priključiti se određenim aktivnostima, no nije upoznat ili spreman sa aktivnostima, sustav nam daje mogućnost uzimanja privatnog trenera koji će korisnika upoznati sa načinom rada i upoznati sa svim aktivnostima|U sustavu na popisu moraju biti prikazani svi dostupni treneri koji se mogu angažirati.|-|
 |FZ-9|Sustav će omogućiti online plaćanje rezervacije prostora|Korisnik može platiti rezervaciju prostora online putem kreditne kartice koji omogućava provedbu pojedine transakcije.|Nakon plaćanja odabrane rezervacije, sustav ažurira status plaćene rezervacije u „Plaćena“|-|
-|FZ-10|-|-|-|-|
-|FZ-11|-|-|-|-|
-|FZ-12|-|-|-|-|
+|FZ-10|Sustav nam omogućuej kreiranje i ažuriranje cjenika usluga|Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postojećih, dok korisnik ima opciju samo pregledati cjenik.|-|-|
+|FZ-11|Sustav nam omogućuje stvaranje obrazca za prigovore/poboljšanja|Korisnik ima mogućnost kreiranja obrazca za prigovore/poboljšanja. Zaposlenik prigovor/poboljšanje može prihvatiti ili odbiti uz obrazloženje u komentaru.|-|-|
+|FZ-12|Sustav nam omogućuje evidenciju termina korisnika|Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati rezultate odigranih susreta. Također aplikacija nudi mogućnost generiranja osoba u timove za sljedeći termin odigravanja susreta.|Ukoliko je korisnik prisustvovao određenom terminu, ima mogućnost evidentirati rezultat ili dodati određene bilješke za navedeni termin|-|
 
 ## 2.1.8 Nefunkcionalni zahtjevi (Leon Špiranec)
 #### 2.1.8.1 Izgled sofwera 
