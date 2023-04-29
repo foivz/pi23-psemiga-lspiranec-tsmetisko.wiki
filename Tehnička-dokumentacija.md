@@ -77,6 +77,15 @@ Sustav treba raditi na računalima sa Windows 11 operacijskim sustavom ili niže
 #### 2.1.8.5 Sigurnost i privatnos 
 Potrebno je dobro osigurati i zaštititi osjetljive podatke od trećih, zlonamjernih strana. U aplikaciji stoga postoji prijava u sustav za koju je potrebno unijeti ispravnu kombinaciju korisničkog imena i lozinke.
 
+## 2.2 Specifikacija dizajna proizvoda (Petar Šemiga)
+### 2.2.1 Namjena aplikacije
+### 2.2.2 Namjena dokumenta 
+### 2.2.3 Opseg projekta
+### 2.2.4 Pohrana podataka
+
+## 2.3 Dizajn softverskog sustava (Petar Šemiga)
+## 2.4 Arhitektura sustava (Petar Šemiga)
+
 
 ## 2.5 Detaljna specifikacija funkcionalnosti registracije i prijave, prijave za izradu vlastitih trening programa te izbora i pregleda terena (Leon Špiranec)
 
