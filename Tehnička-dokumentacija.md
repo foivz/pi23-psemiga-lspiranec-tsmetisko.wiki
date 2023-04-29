@@ -302,6 +302,7 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i
 ![dijagramaktivnosti1](https://user-images.githubusercontent.com/92997956/235319659-74f31e72-afbe-42c2-a406-61029b8ff5c9.JPG)
 
 **dijagram slijeda**
+![dijagramslijeda1](https://user-images.githubusercontent.com/92997956/235321827-0e1f787c-25b6-48f7-a7e0-649ff0fd2494.JPG)
 
 
 ### 2.8.2 Slučaj korištenja evidencija termina
@@ -320,16 +321,19 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i
 ![dijagramaktivnosti2 1](https://user-images.githubusercontent.com/92997956/235319674-20d13e9e-14e1-4eb5-b78f-8dc3675f0969.JPG)
 
 **dijagram slijeda dodavanja termina**
+![dijagramslijeda2 1](https://user-images.githubusercontent.com/92997956/235321837-13d582b6-26a7-4e06-abf5-5f3cc9f49c1a.JPG)
 
 **dijagram aktivnosti ažuriranja termina**
 ![dijagramaktivnosti2 2](https://user-images.githubusercontent.com/92997956/235319699-8ed98282-dd01-402a-ac0c-70185d67e880.jpg)
 
 **dijagram slijeda ažuriranja termina**
+![dijagramslijeda2 2](https://user-images.githubusercontent.com/92997956/235321847-1c30ac36-be86-479b-adc1-bfb1938e487a.JPG)
 
 **dijagram aktivnosti brisanja termina**
 ![dijagramaktivnosti2 3](https://user-images.githubusercontent.com/92997956/235319736-a4fde6f8-2153-41ed-ae9f-9aee112c7fa7.JPG)
 
 **dijagram slijeda brisanja termina**
+![diajgramslijeda2 3](https://user-images.githubusercontent.com/92997956/235321856-943df890-9f59-4d40-b846-4808aa6234d6.JPG)
 
 ### 2.8.3 Slučaj korištenja stvaranje i brisanje terena
 #### 2.8.3.1 Opis
@@ -347,8 +351,11 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i
 ![dijagramaktivnosti3 1](https://user-images.githubusercontent.com/92997956/235319763-d19371cd-e12b-4525-a3af-3d5fb1e1ddbf.jpg)
 
 **dijagram slijeda dodavanja terena**
+![dijagramslijeda3 1](https://user-images.githubusercontent.com/92997956/235321884-fbca7d73-f400-4a28-b294-81c6cec3d74f.JPG)
 
 **dijagram aktivnosti brisanja terena**
 ![dijagramaktivnosti3 2](https://user-images.githubusercontent.com/92997956/235319784-e2ad8663-376c-4d71-8d46-69b700f3c149.JPG)
 
 **dijagram slijeda brisanja terena**
+![dijagramslijeda3 3](https://user-images.githubusercontent.com/92997956/235321892-835891b3-c799-4034-9cf0-a133aa67706f.JPG)
+
