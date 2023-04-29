@@ -288,15 +288,33 @@ Plaćanje – dijagram slijeda
 ## 2.8 Detaljna specifikacija funkcionalnosti kreiranja događaja, evidencije termina i stvaranje i brisanje terena(Petar Šemiga)
 ### 2.8.1 Slučaj korištenja kreiranje događaja
 #### 2.8.1.1 Opis
+Ova funkcionalnost omogućava kreiranje događaja kojem se pridodaje slobodan teren te taj događaj postaje dostupan za pregled svima i time se ostali korisnici mogu priključiti zadanom događaju.
 #### 2.8.1.2 Scenarij korištenja
+1. Korisnik pristupa formi prikaza slobodnih terena
+2. Korisnik odabire jedan od slobodnih terena
+3. Otvara se forma za kreiranje događaja
+4. Događaj se sprema u bazu podataka
+
 #### 2.8.1.3 Logika scenarija
 
 ### 2.8.2 Slučaj korištenja evidencija termina
 #### 2.8.2.1 Opis
+Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti ažurirati dostupnost svakog, dodavati nove i brisati stare termine.
 #### 2.8.2.2 Scenarij korištenja
+1. Zaposlenik pristupa formi evidencije termina
+2. Zaposlenik odabire dodavanje, brisanje ili ažuriranje termina
+3. Zaposlenik izvršava jednu od mogućnosti
+4. Aplikacija pohranjuje ažurirane podatke u bazu podataka
+
 #### 2.8.2.3 Logika scenarija
 
 ### 2.8.3 Slučaj korištenja stvaranje i brisanje terena
 #### 2.8.3.1 Opis
+Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti kreirati novi teren ili izbrisati postojeći u slučaju nekorištenja ili nekih drugih komplikacija.
 #### 2.8.3.2 Scenarij korištenja
+1. Zaposlenik pristupa formi prikaza svih terena
+2. Zaposlenik dodaje novi ili odabire postojeći teren
+3. Ovisno o odabiru može ispuniti podatke o novom ili izbrisati postojeći teren
+4. Aplikacija pohranjuje ažurirane podatke u bazu podataka
+
 #### 2.8.3.3 Logika scenarija
