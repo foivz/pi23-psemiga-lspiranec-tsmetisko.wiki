@@ -215,8 +215,8 @@ Najam privatnog trenera – dijagram slijeda
 
 
 
-###2.7.3. Slučaj korištenja najma sportske opreme
-####2.7.3.1 Opis
+### 2.7.3. Slučaj korištenja najma sportske opreme
+#### 2.7.3.1 Opis
 Iznajmljeni prostor, opremu ili trenera korisnik može platiti karticom putem aplikacije.
 #### 2.7.3.2 Scenarij korištenja
 1. Korisnik pristupa formi za plaćanje
