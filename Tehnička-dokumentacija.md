@@ -299,7 +299,7 @@ Ova funkcionalnost omogućava kreiranje događaja kojem se pridodaje slobodan te
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
 
 **dijagram aktivnosti**
-
+![dijagramaktivnosti1](https://user-images.githubusercontent.com/92997956/235319659-74f31e72-afbe-42c2-a406-61029b8ff5c9.JPG)
 
 **dijagram slijeda**
 
@@ -316,8 +316,20 @@ Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti ažurir
 #### 2.8.2.3 Logika scenarija
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
 
-**dijagram aktivnosti**
-**dijagram slijeda**
+**dijagram aktivnosti dodavanja termina**
+![dijagramaktivnosti2 1](https://user-images.githubusercontent.com/92997956/235319674-20d13e9e-14e1-4eb5-b78f-8dc3675f0969.JPG)
+
+**dijagram slijeda dodavanja termina**
+
+**dijagram aktivnosti ažuriranja termina**
+![dijagramaktivnosti2 2](https://user-images.githubusercontent.com/92997956/235319699-8ed98282-dd01-402a-ac0c-70185d67e880.jpg)
+
+**dijagram slijeda ažuriranja termina**
+
+**dijagram aktivnosti brisanja termina**
+![dijagramaktivnosti2 3](https://user-images.githubusercontent.com/92997956/235319736-a4fde6f8-2153-41ed-ae9f-9aee112c7fa7.JPG)
+
+**dijagram slijeda brisanja termina**
 
 ### 2.8.3 Slučaj korištenja stvaranje i brisanje terena
 #### 2.8.3.1 Opis
@@ -331,5 +343,12 @@ Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti kreirat
 #### 2.8.3.3 Logika scenarija
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
 
-**dijagram aktivnosti**
-**dijagram slijeda**
+**dijagram aktivnosti dodavanja terena**
+![dijagramaktivnosti3 1](https://user-images.githubusercontent.com/92997956/235319763-d19371cd-e12b-4525-a3af-3d5fb1e1ddbf.jpg)
+
+**dijagram slijeda dodavanja terena**
+
+**dijagram aktivnosti brisanja terena**
+![dijagramaktivnosti3 2](https://user-images.githubusercontent.com/92997956/235319784-e2ad8663-376c-4d71-8d46-69b700f3c149.JPG)
+
+**dijagram slijeda brisanja terena**
