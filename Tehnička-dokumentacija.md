@@ -74,18 +74,39 @@ Podaci se moraju procesuirati, pohranjivati i izmjenjivati dovoljno velikom brzi
 Aplikacija je nužna obraditi određene podatke u što kraćem vremenskom intervalu.
 #### 2.1.8.4 Izvođenje softwera i okruženje
 Sustav treba raditi na računalima sa Windows 11 operacijskim sustavom ili niže.
-#### 2.1.8.5 Sigurnost i privatnos 
+#### 2.1.8.5 Sigurnost i privatnost 
 Potrebno je dobro osigurati i zaštititi osjetljive podatke od trećih, zlonamjernih strana. U aplikaciji stoga postoji prijava u sustav za koju je potrebno unijeti ispravnu kombinaciju korisničkog imena i lozinke.
 
 ## 2.2 Specifikacija dizajna proizvoda (Petar Šemiga)
 ### 2.2.1 Namjena aplikacije
+Aplikacija Rent-A-Field namijenjena je za pojedince koji treniraju u sportskim centrima te žele mogućnosti rezervacije i najma prostora imati olakšane i čim brže izvedive. Cilj aplikacije je korisnicima omogućiti pronalazak slobodnih prostora i slobodnih termina u trenutku kad im je potrebno te tako smanjiti gubljenje vremena na pozive i e-mailove.
 ### 2.2.2 Namjena dokumenta 
+Namjena dokumenta je detaljnija razrada ranije navedenih funkcionalnosti koje moraju zadovoljavati opis svojim radom. Taj isti dokument će obuhvaćati sve bitne aspekte koje se odnose na funkcionalnosti same aplikacije kako bi u budućnosti taj dokument bio razumljiv te bi ga drugi programeri mogli koristiti na daljnjem razvoju aplikacije.
 ### 2.2.3 Opseg projekta
+Opseg ovog projekta opisuje rezervaciju i najam sportskih terena te priključivanje nekom od već rezerviranih prostora. Cilj projekta je izrada aplikacija koja će svojom jednostavnošću i dizajnom očarati korisnike i probiti se na tržištu. Baza podataka koja će biti korištena se nalazi na udaljenom serveru.
 ### 2.2.4 Pohrana podataka
+Ovdje će biti navedene tablice podataka u koje će se spremati različiti podaci:
+Korisnici – svaki korisnik koji će se koristiti aplikacijom će biti registriran i pohranjen u bazu podataka. Korisnik će biti identificiran imenom, prezimenom, email adresom i brojem mobitela
+Zaposlenici – kao i korisnik, zaposlenik će biti registriran u aplikaciji i uz sve atribute koje sadržava korisnik dodatno će imati mjesto gdje je zaposlen, radno vrijeme i ulogu.
+Sportski prostor – Svaki od sportskih prostora sadržava ime, adresu, sliku, datum i vrijeme u kojima je moguć najam i rezervacija prostora.
+Rezervacija – Svaka rezervacija napravljena kroz aplikaciju bit će spremljena u bazu podataka, a sastojat će se identifikacijskog broja, datuma i duljine (u satima) rezervacije i korisnika koji je rezervirao.
 
 ## 2.3 Dizajn softverskog sustava (Petar Šemiga)
-## 2.4 Arhitektura sustava (Petar Šemiga)
+Slučaj korištenja „Registracija i prijava“ (Leon Špiranec)
+Slučaj korištenja „Prijava za izradu vlastitih trening programa“ (Leon Špiranec)
+Slučaj korištenja „Izbor i pregled terena“ (Leon Špiranec)
+Slučaj korištenja „Kreiranje događaja“ (Petar Šemiga)
+Slučaj korištenja „Evidencija termina“ (Petar Šemiga)
+Slučaj korištenja „Stvaranje i brisanje terena“ (Petar Šemiga)
+Slučaj korištenja „Najam sportske opreme“ (Tomislav Smetiško)
+Slučaj korištenja „Najam privatnog trenera“ (Tomislav Smetiško)
+Slučaj korištenja „Plaćanje“ (Tomislav Smetiško)
+Slučaj korištenja „Kreiranje i ažuriranje cjenika“ (David Milanović)
+Slučaj korištenja „Stvaranje obrazca za prigovore/poboljšanja“ (David Milanović)
+Slučaj korištenja „Evidencija termina korisnika“ (David Milanović)
 
+## 2.4 Arhitektura sustava (Petar Šemiga)
+Softversko rješenje koje nudi Rent-A-Field biti će prikazano od visoke prema nižoj razini apstrakcije, a sama aplikacija konstantno komunicira s bazom podataka te pruža vanjski API putem kojeg se može plaćati karticom.
 
 ## 2.5 Detaljna specifikacija funkcionalnosti registracije i prijave, prijave za izradu vlastitih trening programa te izbora i pregleda terena (Leon Špiranec)
 
