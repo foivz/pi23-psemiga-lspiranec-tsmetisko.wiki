@@ -192,7 +192,6 @@ Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postoje
 4. Nakon popunjavanja, sustav pohranjuje promjene
 5. Korisnik ima mogućnost pregleda cjenika
 ![Use Case Diagram1](https://user-images.githubusercontent.com/100964230/235294649-f1c265f5-6902-4bcc-afe3-f9b13a272c64.jpg)
-#### 2.5.2.3 Logika scenarija
 #### 2.6.1.3 Logika scenarija
 
 ### 2.6.2 Slučaj korištenja stvaranje obrasca za prigovore/poboljšanja
@@ -207,6 +206,8 @@ Korisnik ima mogućnost kreiranja obrasca za prigovore/poboljšanja. Zaposlenik 
 5. Nakon kreiranja, sustav pohranjuje podatke te korisnik čeka odgovor administratora.
 ![Use Case Diagram2](https://user-images.githubusercontent.com/100964230/235294719-b8c7e2b6-cea1-4b37-a6c0-73c9b1a12d7b.jpg)
 #### 2.6.2.3 Logika scenarija
+Dijagram aktivnosti
+![Activity Diagram2](https://user-images.githubusercontent.com/100964230/235295594-421c942f-b3db-41bf-b4f6-031b6cf8b1bd.jpg)
 
 ### 2.6.3 Slučaj korištenja evidencija termina korisnika
 
@@ -219,3 +220,5 @@ Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati
 4. Korisnik odabire željeni sport te unosi imena u polja predviđena za to (broj polja je u ovisnosti od odabranog sporta)
 5. Sustav generira unesena imena u različite timove po principu randomizacije
 #### 2.6.3.3 Logika scenarija
+Dijagram aktivnosti
+![Activity Diagram3](https://user-images.githubusercontent.com/100964230/235295643-2a026994-7bf9-4277-81aa-fa71f6f86367.jpg)
