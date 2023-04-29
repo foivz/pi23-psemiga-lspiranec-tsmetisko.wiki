@@ -296,6 +296,11 @@ Ova funkcionalnost omogućava kreiranje događaja kojem se pridodaje slobodan te
 4. Događaj se sprema u bazu podataka
 
 #### 2.8.1.3 Logika scenarija
+Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
+
+**dijagram aktivnosti**
+**dijagram slijeda**
+
 
 ### 2.8.2 Slučaj korištenja evidencija termina
 #### 2.8.2.1 Opis
@@ -307,6 +312,10 @@ Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti ažurir
 4. Aplikacija pohranjuje ažurirane podatke u bazu podataka
 
 #### 2.8.2.3 Logika scenarija
+Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
+
+**dijagram aktivnosti**
+**dijagram slijeda**
 
 ### 2.8.3 Slučaj korištenja stvaranje i brisanje terena
 #### 2.8.3.1 Opis
@@ -318,3 +327,7 @@ Ova funkcionalnost dostupna je svim zaposlenicima i oni su u mogućnosti kreirat
 4. Aplikacija pohranjuje ažurirane podatke u bazu podataka
 
 #### 2.8.3.3 Logika scenarija
+Unutarnja logika slučajeva korištenja biti će opisana dijagramom aktivnosti i dijagramom slijeda.
+
+**dijagram aktivnosti**
+**dijagram slijeda**
