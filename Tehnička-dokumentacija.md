@@ -233,6 +233,7 @@ Aplikacija ima mogućnost evidentiranja termina gdje korisnik može evidentirati
 3. Sustav pohranjuje podatke.
 4. Korisnik odabire željeni sport te unosi imena u polja predviđena za to (broj polja je u ovisnosti od odabranog sporta)
 5. Sustav generira unesena imena u različite timove po principu randomizacije
+![Use Case Diagram3](https://user-images.githubusercontent.com/100964230/235369357-3a13f796-476c-407a-992a-7c94056c2054.jpg)
 #### 2.6.3.3 Logika scenarija
 Dijagram aktivnosti
 ![Activity Diagram3](https://user-images.githubusercontent.com/100964230/235295643-2a026994-7bf9-4277-81aa-fa71f6f86367.jpg)
