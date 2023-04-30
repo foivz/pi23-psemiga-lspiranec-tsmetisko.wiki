@@ -98,6 +98,8 @@ Ovdje će biti navedene tablice podataka u koje će se spremati različiti podac
 •Rezervacija – Svaka rezervacija napravljena kroz aplikaciju bit će spremljena u bazu podataka, a sastojat će se identifikacijskog broja, datuma i duljine (u satima) rezervacije i korisnika koji je rezervirao.
 
 ## 2.3 Dizajn softverskog sustava (Petar Šemiga)
+![ERA](https://user-images.githubusercontent.com/92997956/235373334-c384bbb3-1863-4221-b7ea-dbdbf60440c1.jpg)
+
 •Slučaj korištenja „Registracija i prijava“ (Leon Špiranec)
 
 •Slučaj korištenja „Prijava za izradu vlastitih trening programa“ (Leon Špiranec)
