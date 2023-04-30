@@ -29,13 +29,13 @@ Također, pomoću programa Microsoft Project 2013 generirali smo izvještaje koj
 
 ---
 ## **1.4 Troškovi**
-### **1.4.1Fiksni troškovi**
+### **1.4.1 Fiksni troškovi**
 
 * Ukupna vrijednost računala i računalne opreme za mjesec dana – 2.000,00 €
 * Ukupna vrijednost licenci za software-e – 150,00 €
 * Troškovi najamnine prostora za razdoblje od mjesec dana – 750,00 €
 
-### **1.4.2Varijabilni troškovi**
+### **1.4.2 Varijabilni troškovi**
 
 Pod varijabilne troškove smo uračunali troškove potrošnje električne energije koja bi iznosila otprilike 70,00 €.
 
