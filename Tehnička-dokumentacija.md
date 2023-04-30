@@ -183,6 +183,10 @@ Korisnik dobiva uvid u raspoloživost i popis svih terena
 4. Korisnik odabire željeni teren
 5. Aplikacija otvara novu formu odabranog terena
 #### 2.5.4.3 Logika scenarija
+![Dijagram aktivnosti - Izbor i pregled terena] 
+![activity_diagram_fz3](https://user-images.githubusercontent.com/92997803/235346148-c2f6d396-5f55-4c5a-81ff-ec5835d01dad.jpg)
+![Dijagram slijeda - Izbor i pregled terena] 
+![sequence_diagram_fz3](https://user-images.githubusercontent.com/92997803/235346171-8ea92525-12b2-4029-978b-9d85bb495e91.jpg)
 
 ## 2.6 Detaljna specifikacija funkcionalnosti kreiranje i ažuriranje cjenika, stvaranje obrasca za prigovore/poboljšanja i evidencija termina korisnika (David Milanović)
 
