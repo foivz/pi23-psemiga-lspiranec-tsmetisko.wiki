@@ -45,7 +45,7 @@ Nije potrebno definirati nikakve posebne aspekte problemske domene i budućeg so
 ## 2.1.7 Funkcionalni Zahtjevi (Leon Špiranec)
 | zahtjev | obrazloženje | način prikaza | prioritet [1-5] | izvor |
 |  :---:  |  :---:  | :---:  |  :---:  |  :---:  |
-|FZ-1|Sustav će omogućiti registraciju svim korisnicima te prijavu samo registriranim korisnicima i zaposlenicima |Rent-A-Field mora dozvoliti registraciju za bilo kojeg novog korisnika kako bi mogao izraditi korisnički račun i koristiti aplikaciju te omogučiti prijavu na samo one korisnike koji su prvotno izradili korisnički račun, tj. registrirali se. Zaposlenici već unaprijed imaju zadane podatke za prijavu. | Upisom novih vlastitih podataka treba rezultirati izradom novog računa te omogučiti daljni rad u sustavu. Upis ispravnih korisničkih podataka rezultira uspješnom prijavom i omogućava korisniki daljnji rad u sustavu. Unosom neispravnih korisničkih podataka, nije moguća u prijava u sustav te daljnji rad.|1|Naziv dokumenta kojim je zahtjev propisan ili dionika koji je podnio zahtjev.|
+|FZ-1|Sustav će omogućiti registraciju svim korisnicima te prijavu samo registriranim korisnicima i zaposlenicima |Rent-A-Field mora dozvoliti registraciju za bilo kojeg novog korisnika kako bi mogao izraditi korisnički račun i koristiti aplikaciju te omogučiti prijavu na samo one korisnike koji su prvotno izradili korisnički račun, tj. registrirali se. Zaposlenici već unaprijed imaju zadane podatke za prijavu. Nakon uspješne prijave korisnik dobiva jedinstvenu člansku iskaznicu sa QR kodom preko kojeg će se ubuduće moći prijaviti, bez unosa podataka. | Upisom novih vlastitih podataka treba rezultirati izradom novog računa te omogučiti daljni rad u sustavu. Upis ispravnih korisničkih podataka rezultira uspješnom prijavom i omogućava korisniki daljnji rad u sustavu. Unosom neispravnih korisničkih podataka, nije moguća u prijava u sustav te daljnji rad.|1|Naziv dokumenta kojim je zahtjev propisan ili dionika koji je podnio zahtjev. Nakon uspješne registracije, generira se jedinstveni QR kod za svakog registriranog korisnika i zaposlenika.|
 |FZ-2|Sustav će nam omogućiti izradu vlastitih trening programa|Ukoliko korisnik ima želje i ambicije za dijeljenjem i pokazivanjem svog znanja na ostale, moguće je izraditi vlastiti program u koji će se moći priključivati ostali korisnici|Na popisu željeni sportski prostor mora biti u određeno vrijeme dostupan kako bi se rezervirao i izradio vlastiti trening program. Ukoliko je željeni prostor već rezerviran, nije moguće izraditi vlastiti trening program.|5|
 |FZ-3|Sustav će nam omogućiti uvid u raspoloživost i popis svih terena|Kako bi korisnici imali uvid u raspoloživost te popis svih prostora, bitno je pravovremeno voditi evidenciju svih dostupnih prostora.|U sustavu je moguće vidjeti dostupnost nekog prostora te shodno tome, korisnik može odabrati neki teren|3|
 |FZ-4|Korisnik ima mogućnost odabrati slobodan teren te mu prirodati novonastali događaj |Korisnik bira između slobodnih terena te je u mogućnosti kreirati vlastiti događaj te postaje dostupan za pregled svima i time se ostali korisnici mogu priključiti zadanom događaju|Korisniku je prikazan popis terena na kojima je moguće kreirati vlastiti događaj|-|
@@ -129,12 +129,13 @@ Softversko rješenje koje nudi Rent-A-Field biti će prikazano od visoke prema n
 
 ### 2.5.1 Slučaj korištenja registracije zaposlenika i članova
 #### 2.5.1.1 Opis
-Slučaj korištenja Registracija mogu aktivirati samo neregistrirani korisnici. Popunjavanjem ove forme neregistrirani korisnici registriraju se u sustav te dobivaju sve mogućnosti registriranog korisnika koje su opisane u dijagramima slučajeva korištenja.
+Slučaj korištenja Registracija mogu aktivirati samo neregistrirani korisnici. Popunjavanjem ove forme neregistrirani korisnici registriraju se u sustav te dobivaju sve mogućnosti registriranog korisnika koje su opisane u dijagramima slučajeva korištenja. Nakon uspješne registracije, korisnik dobiva člansku iskaznicu sa jedinstvenim QR kodom kojim će se ubuduće moći prijaviti u sustav bez potrebnog unosa podataka.
 
 #### 2.5.1.2 Scenarij korištenja
 1. Korisnik ulazi u formu registracija
 2. Korisnik popunjava formu za unos podataka
 3. Sustav provjerava ispravnost unesenih podataka te dodaje korisnika u listu registriranih korisnika
+4. Sustav generira personaliziran QR kod.
 ![us_rega](https://user-images.githubusercontent.com/92997803/167312469-69c7659d-daca-49dd-8e3a-d0e6106e9bac.jpg)
 #### 2.5.1.3 Logika scenarija
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i dijagramom aktivnosti.
