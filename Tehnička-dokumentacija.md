@@ -153,7 +153,7 @@ Slučaj korištenja Prijava mogu aktivirati samo registrirani korisnici. Popunja
 2. Korisnik popunjava formu za unos podataka
 3. Sustav pokreće početnu formu i daje korisniku ovlasti ovisno o njegovoj ulozi
 Preko dijagrama slučaja korištenja prikazat ćemo kako registrirani korisnik dolazi u interakciju sa sustavom za prijavu. Na slici ispod prikazan je dijagram slučajeva korištenja Prijava.
-![rega](https://user-images.githubusercontent.com/92997803/167312638-db8a2fb8-87f1-4696-b4df-9354ed31b7a1.jpg)
+![Use Case Diagram rega](https://user-images.githubusercontent.com/100964230/235372971-95cc61e9-c2d5-47a3-8b43-2eeff8579613.jpg)
 #### 2.5.2.3 Logika scenarija
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i dijagramom aktivnosti.
 **dijagram aktivnosti**
