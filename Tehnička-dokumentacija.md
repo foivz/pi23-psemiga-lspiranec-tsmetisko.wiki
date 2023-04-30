@@ -142,7 +142,7 @@ Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i di
 **dijagram aktivnosti**
 ![dijagram_aktivnosti_registracija vpd](https://user-images.githubusercontent.com/92997803/167312491-be8fc0f6-da21-480f-95b9-59391fdc2bc1.jpg)
 **dijagram klasa**
-![dk_registracija (1)](https://user-images.githubusercontent.com/92997803/167312508-25115e6b-0b18-4c8b-a30e-3ca00bb5b7ed.jpg)
+![noviklasa](https://user-images.githubusercontent.com/100964230/235373184-903312b1-2c30-41d7-92a2-0f078a6e236e.jpg)
 
 ## 2.5.2 Slučaj korištenja prijave zaposlenika i članova
 #### 2.5.2.1 Opis
