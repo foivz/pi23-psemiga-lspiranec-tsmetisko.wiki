@@ -170,9 +170,9 @@ Korisnik kroz aplikaciju može izraditi i svoje vlastite trening programe u koje
 3. Korisnik ispunjava obrazac
 4. Sustav dodaje program na popis vlastitih trening programa
 #### 2.5.3.3 Logika scenarija
-Dijagram aktivnosti - Prijava za izradu vlastitih trening programa(https://user-images.githubusercontent.com/92980414/167313832-9822fe87-6f1f-49c0-a560-7d54eb2c04bb.jpg)
+Dijagram aktivnosti - Prijava za izradu vlastitih trening programa![2533prva](https://user-images.githubusercontent.com/100964230/235368796-4b8f3011-46fb-47d2-aaed-e649bb181800.jpg)
 
-Dijagram slijeda - Prijava za izradu vlastitih trening programa(https://user-images.githubusercontent.com/92980414/167313840-1812f11a-6205-4d69-9cd9-8885d9f0b482.jpg)
+Dijagram slijeda - Prijava za izradu vlastitih trening programa![2533druga](https://user-images.githubusercontent.com/100964230/235368811-3551c094-bc5c-4064-9f78-6a3f17d33957.jpg)
 
 ## 2.5.4 Slučaj korištenja izbora i pregleda terena
 #### 2.5.4.1 Opis
