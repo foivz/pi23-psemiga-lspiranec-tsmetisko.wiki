@@ -136,7 +136,7 @@ Slučaj korištenja Registracija mogu aktivirati samo neregistrirani korisnici. 
 2. Korisnik popunjava formu za unos podataka
 3. Sustav provjerava ispravnost unesenih podataka te dodaje korisnika u listu registriranih korisnika
 4. Sustav generira personaliziran QR kod.
-![us_rega](https://user-images.githubusercontent.com/92997803/167312469-69c7659d-daca-49dd-8e3a-d0e6106e9bac.jpg)
+![Use Case Diagramregggg](https://user-images.githubusercontent.com/100964230/235373267-1c741f2e-7630-4b3a-809a-6e16e4651854.jpg)
 #### 2.5.1.3 Logika scenarija
 Unutarnja logika slučajeva korištenja biti će opisana dijagramom slijeda i dijagramom aktivnosti.
 **dijagram aktivnosti**
