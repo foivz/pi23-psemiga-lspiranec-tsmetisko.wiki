@@ -97,8 +97,8 @@ Ovdje će biti navedene tablice podataka u koje će se spremati različiti podac
 
 •Rezervacija – Svaka rezervacija napravljena kroz aplikaciju bit će spremljena u bazu podataka, a sastojat će se identifikacijskog broja, datuma i duljine (u satima) rezervacije i korisnika koji je rezervirao.
 
-## 2.3 Dizajn softverskog sustava (Petar Šemiga)
-![ERA](https://user-images.githubusercontent.com/92997956/235373334-c384bbb3-1863-4221-b7ea-dbdbf60440c1.jpg)
+## 2.3 Dizajn softverskog sustava (Tomislav Smetiško)
+![era drawio](https://github.com/foivz/pi23-psemiga-lspiranec-tsmetisko/assets/92980414/6368c586-4b0e-4977-9132-86ec095d9263)
 
 •Slučaj korištenja „Registracija i prijava“ (Leon Špiranec)
 
@@ -276,7 +276,7 @@ Najam privatnog trenera – dijagram slijeda
 
 
 
-### 2.7.3. Slučaj korištenja najma sportske opreme
+### 2.7.3. Slučaj korištenja plaćanja rezervacija
 #### 2.7.3.1 Opis
 Iznajmljeni prostor, opremu ili trenera korisnik može platiti karticom putem aplikacije.
 #### 2.7.3.2 Scenarij korištenja
