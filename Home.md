@@ -27,7 +27,7 @@ F02 | Prijava za izradu vlastitih trening programa | Korisnik se može prijaviti
 F03 | Izbor i pregled terena | Korisnik dobiva uvid u raspoloživost i popis terena | Leon Špiranec
 F04 | Kreiranje događaja | Korisnik kreira događaj kojem prirodaje teren | Petar Šemiga
 F05 | Evidencija događaja| Zaposlenik može dodavati, ažurirati i brisati događaje. | Petar Šemiga
-F06 | Stvaranje, brisanje i ažuriranje prostora| Zaposlenik može dodavati nove, brisati i ažurirati postojeće sportske prostore | Petar Šemiga
+F06 | Evidencija sportskog prostora| Zaposlenik može dodavati nove, brisati i ažurirati postojeće sportske prostore | Petar Šemiga
 F07 | Najam sportske opreme | Korisnik je u mogućnosti unajmiti dodatne sportske rekvizite (lopte, reketi, sprave i pomagala...), a rezervacija je potvrđena ispisanom potvrdom | Tomislav Smetiško
 F08 | Najam privatnog trenera | Korisnik može unajmiti privatnog trenera i ima mogućnost individualnih treninga | Tomislav Smetiško
 F09 | Plaćanje | Korisnik odabire način plaćanja, ima opciju plačanja gotovinom u centru ili karticom preko aplikacije. | Tomislav Smetiško
