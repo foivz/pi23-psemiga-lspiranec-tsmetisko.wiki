@@ -202,7 +202,7 @@ Zaposlenik ima mogućnost dodavanja novih stavki u cjenik te ažuriranje postoje
 3. Popunjava sva polja koja su obavezna
 4. Nakon popunjavanja, sustav pohranjuje promjene
 5. Korisnik ima mogućnost pregleda cjenika
-![Use Case Diagram1](https://user-images.githubusercontent.com/100964230/235294649-f1c265f5-6902-4bcc-afe3-f9b13a272c64.jpg)
+![Use Case Diagram1](![Use Case Diagram novi cjenik1](https://github.com/foivz/pi23-psemiga-lspiranec-tsmetisko/assets/100964230/ea2818e4-42d4-4e5f-805a-f7bb530e2d5a))
 #### 2.6.1.3 Logika scenarija
 Dijagram slijeda
 ![Sequence Diagram1](https://user-images.githubusercontent.com/100964230/235296647-4409929e-9e06-43fe-94b3-08151c7b38f8.jpg)
